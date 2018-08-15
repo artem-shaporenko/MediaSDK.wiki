@@ -79,7 +79,7 @@ Problem Statement
 ###### Figure 1. wavefront dependency
 
 
-![wavefront dependency](./thread_dispatching.jpg)
+![wavefront dependency](./ov/thread_dispatching.jpg)
 
 -   thread dispatching - the overhead for thread dispatching is pretty
     high comparing to one macroblock 
@@ -112,7 +112,7 @@ the case below:
 
 ###### Figure 2: MBs per Wavefront in single frame
 
-![MBs per Wavefront](wavefront.jpg)
+![MBs per Wavefront](ov/wavefront.jpg)
 
 -   Result of algorithm and thread dispatching limitations - we can\'t
     utilize VME for 100% at high end GPU SKUs, and even at low-end SKUs
@@ -120,7 +120,7 @@ the case below:
 
 ###### Figure 3. VME utilization at different SKUs.
 
-![vme utilizaion](vme_utilization.jpg)
+![vme utilizaion](ov/vme_utilization.jpg)
 
 -   On a SKL GT4 system, which has 3 slices and 9 VMEs, when encoding
     1080p in \"best speed\" mode, we can only utilize around 30% of the
@@ -134,7 +134,7 @@ the case below:
 ###### Figure 4. VME utilization result.
 
 
-![vme utilization result](vme_result.jpg)
+![vme utilization result](ov/vme_result.jpg)
 
 System utilization
 ------------------
@@ -147,7 +147,7 @@ resolutions. Consider the pipeline below with 4 parallel transcodes:
 
 ###### Figure 5. System utilization bound by EU array.
 
-![System utilization](system_utilization.jpg)
+![System utilization](ov/system_utilization.jpg)
 
 Multi-frame encode concept
 ==========================
@@ -161,7 +161,7 @@ to the same execution time as a single frame.
 
 ###### Figure 6. MFE Encode kernel concept
 
-![concept](mfe_concept.jpg)
+![concept](ov/mfe_concept.jpg)
 
 VME utilization improvement
 ---------------------------
@@ -171,7 +171,7 @@ as single frame.
 
 ###### Figure 7. VME utilization improvement.
 
-![vme improvement](mfe_vme_utilization.jpg)
+![vme improvement](ov/mfe_vme_utilization.jpg)
 
 System utilization improvement
 ------------------------------
@@ -181,6 +181,6 @@ improved, through improved EU Array time utilization.
 
 ###### Figure 8. System utilization improvement.
 
-![system utilization improvement](system_utilization_improvement.jpg)
+![system utilization improvement](ov/system_utilization_improvement.jpg)
 
  
