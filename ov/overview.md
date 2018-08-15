@@ -51,7 +51,7 @@ Before reading
 
 Please take correct, relaxed position
 
-![Before review](./before_review.jpg)
+![Before review](./ov/before_review.jpg)
 
 HW and algorithms limitations overview
 ======================================
